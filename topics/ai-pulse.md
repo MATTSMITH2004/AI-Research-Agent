@@ -708,6 +708,8 @@ none of them were on the list yet.
 
 - Added Nov 28, 2026 from newly used terms: 8-K, presumption of denial, short covering, Form 12b-25, 10-Q certification, Form 4, S-1/A (amended registration statement), Generalized Riemann Hypothesis, Dirichlet L-function, Mathlib, axiom (in Lean), sorry (Lean's unfinished-step marker), kernel / proof checker, VP versus VNP, permanent versus determinant, Exponential Time Hypothesis, Polymath project, handoverism, Jevons paradox, price elasticity, shadow traffic, time to first token, verifier, looped transformer, side letter, credit-default swap.
 
+- Added Dec 5, 2026 from newly used terms: Form 12b-25 (late-filing notice), material weakness, internal control over financial reporting, tone at the top, non-reliance (on a prior controls opinion), transshipment, pretraining, embedded evaluator, waiting period (on recursive self-improvement), perplexity, monitorability, FLOPs (training-compute count), compute threshold, post-quantum cryptography, lattice, ML-KEM / ML-DSA, quasipolynomial, elliptic-curve cryptography (P-256, Curve25519), RSA, hybrid key exchange, CNSA 2.0, cryptographic agility, context exhaust, Model-as-a-Service, revenue-share licence, on-chip memory (SRAM), conversion rate, agentic commerce, cart construction, router (model router), self-preferencing.
+
 ### Video and podcast sources
 
 These are the commentary layer, not a headline feed. Their value is not breaking
