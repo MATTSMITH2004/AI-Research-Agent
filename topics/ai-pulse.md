@@ -710,6 +710,8 @@ none of them were on the list yet.
 
 - Added Dec 5, 2026 from newly used terms: Form 12b-25 (late-filing notice), material weakness, internal control over financial reporting, tone at the top, non-reliance (on a prior controls opinion), transshipment, pretraining, embedded evaluator, waiting period (on recursive self-improvement), perplexity, monitorability, FLOPs (training-compute count), compute threshold, post-quantum cryptography, lattice, ML-KEM / ML-DSA, quasipolynomial, elliptic-curve cryptography (P-256, Curve25519), RSA, hybrid key exchange, CNSA 2.0, cryptographic agility, context exhaust, Model-as-a-Service, revenue-share licence, on-chip memory (SRAM), conversion rate, agentic commerce, cart construction, router (model router), self-preferencing.
 
+- Added Dec 12, 2026 from newly used terms: elliptic-curve cryptography (ECC), cryptocurrency wallet (app holding the keys to crypto), first-look rule, terms-of-service regulation (state action), know-your-customer for model downloads, abc conjecture, effective (a proof that gives a computable bound), Vojta's conjecture, Lean statement with `sorry`, persistent mode (a model working on one task for hours), native audio/video perception, arbitrary code execution, evaluation awareness, output tokens per task (incl. hidden reasoning), time-discounted revenue, "reasonably possible" (loss-contingency threshold), derivative suit, retention grant, upfront contract payment, tranched funding, bond spread (basis points over high grade), equipment lease with upfront rent, de-harnessing, outcome-based pricing, agent context interoperability, CFIUS.
+
 ### Video and podcast sources
 
 These are the commentary layer, not a headline feed. Their value is not breaking
