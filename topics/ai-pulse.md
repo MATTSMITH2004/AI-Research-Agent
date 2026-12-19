@@ -712,6 +712,8 @@ none of them were on the list yet.
 
 - Added Dec 12, 2026 from newly used terms: elliptic-curve cryptography (ECC), cryptocurrency wallet (app holding the keys to crypto), first-look rule, terms-of-service regulation (state action), know-your-customer for model downloads, abc conjecture, effective (a proof that gives a computable bound), Vojta's conjecture, Lean statement with `sorry`, persistent mode (a model working on one task for hours), native audio/video perception, arbitrary code execution, evaluation awareness, output tokens per task (incl. hidden reasoning), time-discounted revenue, "reasonably possible" (loss-contingency threshold), derivative suit, retention grant, upfront contract payment, tranched funding, bond spread (basis points over high grade), equipment lease with upfront rent, de-harnessing, outcome-based pricing, agent context interoperability, CFIUS.
 
+- Added Dec 19, 2026 from newly used terms: preliminary injunction, abnormally dangerous / ultrahazardous activity, strict liability, escrow (in a purchase agreement), superintelligence (in the Doral Declaration's usage), guardrails, conjecture (claim with strong evidence but no experimental confirmation), wet-lab validation, contract research organisation, rubric grading by a model, lock-up expiry, index inclusion / forced index buying, free float, penetration test, restricted-access release (vetted tier), live / full-duplex voice model, labour share of income, long-term unemployment, IP margin, commodity pricing (markup over cost), capacity backstop, workslop, token budget.
+
 ### Video and podcast sources
 
 These are the commentary layer, not a headline feed. Their value is not breaking
