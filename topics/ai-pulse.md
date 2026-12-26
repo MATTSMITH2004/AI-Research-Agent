@@ -539,6 +539,16 @@ printed. Edit it as the rotation changes.
 - Emil Michael — Pentagon undersecretary, defense department.
 - David Sacks — venture investor who advised the Trump administration on AI policy.
 - Zvi Mowshowitz — (see above) writes Don't Worry About the Vase.
+- Sam McCandlish — Anthropic co-founder and Responsible Scaling Officer, the executive who
+  oversees its safety commitments.
+- Arvind Narayanan — Princeton computer scientist who studies how slowly AI spreads through
+  real organizations; co-author of "AI as Normal Technology."
+- Noah Smith — economist and former Bloomberg columnist; writes Noahpinion.
+- Stacy Rasgon — covers chip companies for the research firm Bernstein.
+- Sergey Levine — UC Berkeley professor and co-founder of Physical Intelligence, which builds
+  AI models that control robots; did foundational work on reinforcement learning.
+- Tanay Jaipuria — partner at Wing VC, an early-stage venture firm; writes Tanay's Newsletter.
+- Louis Lehot — partner at the law firm Foley & Lardner; writes on venture and IPO deals.
 - (extend: Levie, Armstrong, Andreessen, Karp, Isenberg, Wildeford, Azhar,
   and others as they recur — one clause each.)
 
@@ -713,6 +723,8 @@ none of them were on the list yet.
 - Added Dec 12, 2026 from newly used terms: elliptic-curve cryptography (ECC), cryptocurrency wallet (app holding the keys to crypto), first-look rule, terms-of-service regulation (state action), know-your-customer for model downloads, abc conjecture, effective (a proof that gives a computable bound), Vojta's conjecture, Lean statement with `sorry`, persistent mode (a model working on one task for hours), native audio/video perception, arbitrary code execution, evaluation awareness, output tokens per task (incl. hidden reasoning), time-discounted revenue, "reasonably possible" (loss-contingency threshold), derivative suit, retention grant, upfront contract payment, tranched funding, bond spread (basis points over high grade), equipment lease with upfront rent, de-harnessing, outcome-based pricing, agent context interoperability, CFIUS.
 
 - Added Dec 19, 2026 from newly used terms: preliminary injunction, abnormally dangerous / ultrahazardous activity, strict liability, escrow (in a purchase agreement), superintelligence (in the Doral Declaration's usage), guardrails, conjecture (claim with strong evidence but no experimental confirmation), wet-lab validation, contract research organisation, rubric grading by a model, lock-up expiry, index inclusion / forced index buying, free float, penetration test, restricted-access release (vetted tier), live / full-duplex voice model, labour share of income, long-term unemployment, IP margin, commodity pricing (markup over cost), capacity backstop, workslop, token budget.
+
+- Added Dec 26, 2026 from newly used terms: restricted versus covered integrated circuit (S. 6088's two chip tiers), key chokepoint equipment, servicing (of lithography tools), unanimous consent, rogue internal deployment (an unmonitored agent with broad access), blocking filter versus after-the-fact monitoring, management override, safety case (evidence that must be approved before an experiment runs), agent ensemble, pretraining block, tokenizer, compute multiplier (an algorithm gain that cuts the chips needed), revenue-share model access, residual value, consent decree, reverse acquihire (license plus hire), change of control, effort level, cost per task, decision model, community-benefit agreement, second-order effects.
 
 ### Video and podcast sources
 

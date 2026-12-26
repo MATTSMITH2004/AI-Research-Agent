@@ -6,6 +6,7 @@ here each Saturday.
 
 | Week of | Word doc | Markdown |
 | --- | --- | --- |
+| December 20–26, 2026 | [ai-pulse-2026-12-26.docx](ai-pulse-2026-12-26.docx) | [ai-pulse-2026-12-26.md](ai-pulse-2026-12-26.md) |
 | December 13–19, 2026 | [ai-pulse-2026-12-19.docx](ai-pulse-2026-12-19.docx) | [ai-pulse-2026-12-19.md](ai-pulse-2026-12-19.md) |
 | December 6–12, 2026 | [ai-pulse-2026-12-12.docx](ai-pulse-2026-12-12.docx) | [ai-pulse-2026-12-12.md](ai-pulse-2026-12-12.md) |
 | November 29–December 5, 2026 | [ai-pulse-2026-12-05.docx](ai-pulse-2026-12-05.docx) | [ai-pulse-2026-12-05.md](ai-pulse-2026-12-05.md) |
